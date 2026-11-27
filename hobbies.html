@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobbies and Interests | Jade</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F3EB;
+            color: #353B32;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVIGATION */
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #D8D2C3;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #556B4F;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #353B32;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #718467;
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        .heading {
+            margin-bottom: 30px;
+        }
+
+        .heading p {
+            color: #718467;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .heading h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            color: #666B60;
+            line-height: 1.8;
+            max-width: 700px;
+            margin-bottom: 40px;
+        }
+
+        /* HOBBY CARDS */
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .hobby-card {
+            background-color: #E9E6DC;
+            border: 1px solid #D8D2C3;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .hobby-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .hobby-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hobby-content {
+            padding: 25px;
+        }
+
+        .hobby-content h2 {
+            color: #556B4F;
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        .hobby-content p {
+            color: #55594F;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* QUOTE */
+        .quote {
+            margin-top: 40px;
+            padding: 30px;
+            background-color: #556B4F;
+            color: #F5F3EB;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        .quote p {
+            font-size: 17px;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #D8D2C3;
+            color: #77796F;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 20px 5%;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .heading h1 {
+                font-size: 35px;
+            }
+
+            .hobby-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hobby-card img {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">MY PERSONAL SPACE</div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="dreams.html">Dreams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOBBIES -->
+    <main class="container">
+
+        <section class="heading">
+            <p>THINGS I ENJOY</p>
+            <h1>My Hobbies & Interests</h1>
+        </section>
+
+        <p class="intro">
+            Everyone has something they enjoy doing during
+            their free time. These activities allow me to
+            relax, have fun, and express myself. Here are
+            some of the things that I enjoy doing the most.
+        </p>
+
+        <section class="hobby-grid">
+
+            <!-- BADMINTON -->
+            <article class="hobby-card">
+
+                <img src="badminton.jpg" alt="Playing badminton">
+
+                <div class="hobby-content">
+                    <h2>Badminton</h2>
+
+                    <p>
+                        Badminton is my favorite sport.
+                        I enjoy playing it because it keeps
+                        me physically active, improves my
+                        skills, and allows me to enjoy my
+                        time with other people. It is also
+                        a great way to stay healthy and
+                        relieve stress.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- MUSIC -->
+            <article class="hobby-card">
+
+                <img src="music.jpg" alt="Music and headphones">
+
+                <div class="hobby-content">
+                    <h2>Music</h2>
+
+                    <p>
+                        I enjoy singing, and it has been one of my hobbies for a long time. I was also part of a band during my senior high school years. Singing helps me relax, express myself, and enjoy my free time. It is something I truly love doing.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- CLASH OF CLANS -->
+            <article class="hobby-card">
+
+                <img src="clash.jpg" alt="Clash of Clans game">
+
+                <div class="hobby-content">
+                    <h2>Clash of Clans</h2>
+
+                    <p>
+                        Clash of Clans is one of my
+                        favorite mobile games. I enjoy
+                        building and upgrading my village,
+                        planning strategies, and joining
+                        clan activities. It makes the
+                        game more exciting and challenging.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- MOBILE LEGENDS -->
+            <article class="hobby-card">
+
+                <img src="ml.jpg" alt="Mobile Legends game">
+
+                <div class="hobby-content">
+                    <h2>Mobile Legends</h2>
+
+                    <p>
+                        I also enjoy playing Mobile
+                        Legends. I like the competitive
+                        gameplay, teamwork, and different
+                        strategies involved in every match.
+                        It is one of the games I play
+                        whenever I want to have fun.
+                    </p>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- QUOTE -->
+        <section class="quote">
+            <p>
+                "Enjoy the little things in life,
+                because one day you will look back
+                and realize they were the big things."
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 My Personal Website | Designed by Jade</p>
+    </footer>
+
+</body>
+</html>

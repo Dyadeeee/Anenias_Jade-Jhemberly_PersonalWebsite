@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Jade</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F3EB;
+            color: #353B32;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVIGATION */
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #D8D2C3;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #556B4F;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #353B32;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #718467;
+        }
+
+        /* ABOUT SECTION */
+        .about-container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        .heading {
+            margin-bottom: 35px;
+        }
+
+        .heading p {
+            color: #718467;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .heading h1 {
+            font-size: 45px;
+            color: #353B32;
+        }
+
+        .about-box {
+            background-color: #E9E6DC;
+            padding: 35px;
+            border-left: 5px solid #556B4F;
+            margin-bottom: 30px;
+        }
+
+        .about-box h2 {
+            color: #556B4F;
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        .about-box p {
+            line-height: 1.8;
+            color: #55594F;
+            font-size: 16px;
+        }
+
+        /* DETAILS */
+        .details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .detail-card {
+            background-color: #F9F8F3;
+            border: 1px solid #D8D2C3;
+            padding: 25px;
+            border-radius: 6px;
+        }
+
+        .detail-card h2 {
+            color: #556B4F;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .detail-card p {
+            line-height: 1.8;
+            color: #55594F;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #D8D2C3;
+            color: #77796F;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 20px 5%;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .heading h1 {
+                font-size: 35px;
+            }
+
+            .details {
+                grid-template-columns: 1fr;
+            }
+
+            .about-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">MY PERSONAL SPACE</div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="dreams.html">Dreams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ABOUT ME -->
+    <main class="about-container">
+
+        <section class="heading">
+            <p>GET TO KNOW ME</p>
+            <h1>About Me</h1>
+        </section>
+
+        <section class="about-box">
+            <h2>Who Am I?</h2>
+
+            <p>
+                Hello! My name is Jade. I am a first-year college
+                student who is still discovering new things about
+                myself and the world around me. I believe that
+                learning is a continuous process, and every
+                experience gives me an opportunity to improve,
+                grow, and become a better version of myself.
+            </p>
+        </section>
+
+        <section class="details">
+
+            <div class="detail-card">
+                <h2>My Hometown</h2>
+
+                <p>
+                    I am from San Cristobal, San Pablo City,
+                    Laguna. It is the place where I grew up and
+                    where many of my experiences and memories
+                    began.
+                </p>
+            </div>
+
+            <div class="detail-card">
+                <h2>Educational Background</h2>
+
+                <p>
+                    I am currently a first-year college student
+                    pursuing a Bachelor of Science in Information
+                    Technology. As a student, I am learning
+                    different concepts and skills that will help
+                    me in my future career.
+                </p>
+            </div>
+
+            <div class="detail-card">
+                <h2>My Personal Background</h2>
+
+                <p>
+                    I am someone who is still learning,
+                    exploring, and figuring out my own path.
+                    I may not have everything figured out yet,
+                    but I am willing to learn, face challenges,
+                    and work toward my goals one step at a time.
+                </p>
+            </div>
+
+            <div class="detail-card">
+                <h2>Interesting Facts About Me</h2>
+
+                <p>
+                    I enjoy learning about programming,
+                    exploring technology, and discovering
+                    new skills. I also enjoy music and singing.
+                    I am interested in how technology works
+                    and how it can be used to create something
+                    useful and meaningful.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 My Personal Website | Designed by Jade</p>
+    </footer>
+
+</body>
+</html>

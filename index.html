@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F3EB;
+            color: #353B32;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVIGATION */
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #D8D2C3;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #556B4F;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #353B32;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #7A906D;
+        }
+
+        /* MAIN CONTENT */
+        .hero {
+            min-height: 85vh;
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .intro {
+            color: #718467;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 65px;
+            line-height: 1.15;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: #718467;
+        }
+
+        .description {
+            color: #666B60;
+            line-height: 1.8;
+            font-size: 16px;
+            max-width: 450px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #556B4F;
+            color: #F5F3EB;
+            padding: 14px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #353B32;
+        }
+
+        /* PROFILE PHOTO */
+        .hero-image {
+            width: 350px;
+            height: 420px;
+            background-color: #D8D2C3;
+            border-radius: 180px 180px 10px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #D8D2C3;
+            color: #77796F;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 20px 5%;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 50px 5%;
+            }
+
+            .hero-text {
+                max-width: 100%;
+            }
+
+            h1 {
+                font-size: 43px;
+            }
+
+            .description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-image {
+                width: 260px;
+                height: 320px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">MY PERSONAL SPACE</div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="dreams.html">Dreams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section class="hero">
+
+            <div class="hero-text">
+                <p class="intro">WELCOME TO MY PERSONAL WEBSITE</p>
+
+                <h1>
+                    Hello, I'm<br>
+                    <span>Jade Jhemberly Anenias</span>
+                </h1>
+
+                <p class="description">
+                    A student, a dreamer, and someone who is
+                    continuously learning and growing. Welcome
+                    to my little corner of the internet where I
+                    share my story, interests, experiences, and
+                    the things that make me who I am.
+                </p>
+
+                <a href="about.html" class="button">
+                    Discover More
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="picture.jpg" alt="My personal photograph">
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 My Personal Website | Designed by Jade</p>
+    </footer>
+
+</body>
+</html>

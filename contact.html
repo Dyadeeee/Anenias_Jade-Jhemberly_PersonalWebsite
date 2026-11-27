@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Jade</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F3EB;
+            color: #353B32;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVIGATION */
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #D8D2C3;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #556B4F;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #353B32;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #718467;
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        .heading {
+            margin-bottom: 25px;
+        }
+
+        .heading p {
+            color: #718467;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .heading h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            color: #666B60;
+            line-height: 1.8;
+            max-width: 750px;
+            margin-bottom: 40px;
+        }
+
+        /* CONTACT GRID */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .contact-card {
+            background-color: #E9E6DC;
+            border: 1px solid #D8D2C3;
+            border-radius: 8px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .contact-card h2 {
+            color: #556B4F;
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .contact-card p {
+            color: #55594F;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        /* CONTACT DETAILS */
+        .contact-item {
+            margin-bottom: 25px;
+        }
+
+        .contact-item h3 {
+            color: #556B4F;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .contact-item a {
+            color: #353B32;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .contact-item a:hover {
+            color: #718467;
+            text-decoration: underline;
+        }
+
+        /* CONTACT FORM */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+            color: #353B32;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #D8D2C3;
+            border-radius: 6px;
+            background-color: #F5F3EB;
+            color: #353B32;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #556B4F;
+            color: #F5F3EB;
+            padding: 13px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #718467;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #77796F;
+            margin-top: 15px;
+        }
+
+        /* CLOSING SECTION */
+        .closing {
+            margin-top: 40px;
+            padding: 35px;
+            background-color: #556B4F;
+            color: #F5F3EB;
+            border-radius: 8px;
+        }
+
+        .closing h2 {
+            margin-bottom: 20px;
+            font-size: 25px;
+        }
+
+        .closing p {
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #D8D2C3;
+            color: #77796F;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 20px 5%;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .heading h1 {
+                font-size: 35px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-card {
+                padding: 25px;
+            }
+
+            .closing {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">MY PERSONAL SPACE</div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="dreams.html">Dreams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTACT -->
+    <main class="container">
+
+        <section class="heading">
+            <p>GET IN TOUCH</p>
+            <h1>Contact Me</h1>
+        </section>
+
+        <p class="intro">
+            Welcome to my contact page! If you want to connect
+            with me, share something, or simply get in touch,
+            you can find my contact information below.
+            I would be happy to connect and hear from you.
+        </p>
+
+        <section class="contact-grid">
+
+            <!-- CONTACT INFORMATION -->
+            <article class="contact-card">
+
+                <h2>My Contact Information</h2>
+
+                <div class="contact-item">
+                    <h3>Email Address</h3>
+                    <p>
+                        <a href="mailto:aneniasdyade@gmail.com">
+                            aneniasdyade@gmail.com
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Facebook</h3>
+                    <p>
+                        <a href="https://www.facebook.com/"
+                        target="_blank">
+                            Jade Anenias
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Feel Free to Connect</h3>
+                    <p>
+                        You can reach me through my email
+                        or find me on Facebook. These are
+                        the ways you can connect with me
+                        and get in touch.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- CONTACT FORM -->
+            <article class="contact-card">
+
+                <h2>Send Me a Message</h2>
+
+                <form>
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name"
+                        placeholder="Your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email"
+                        placeholder="Your email address">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject"
+                        placeholder="Message subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message"
+                        placeholder="Write your message here..."></textarea>
+                    </div>
+
+                    <button type="button">Send Message</button>
+
+                </form>
+
+                <p class="note">
+                    This form is for design and demonstration
+                    purposes only.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- CLOSING SECTION -->
+        <section class="closing">
+
+            <h2>Let's Connect!</h2>
+
+            <p>
+                Thank you for taking the time to visit my
+                personal website. I believe that every
+                connection brings an opportunity to learn,
+                share, and grow. I hope you enjoyed exploring
+                my personal space!
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 My Personal Website | Designed by Jade</p>
+    </footer>
+
+</body>
+</html>

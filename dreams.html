@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dreams | Jade</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F3EB;
+            color: #353B32;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVIGATION */
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #D8D2C3;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #556B4F;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #353B32;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #718467;
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        .heading {
+            margin-bottom: 25px;
+        }
+
+        .heading p {
+            color: #718467;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .heading h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            color: #666B60;
+            line-height: 1.8;
+            max-width: 750px;
+            margin-bottom: 40px;
+        }
+
+        /* DREAM CARDS */
+        .dream-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .dream-card {
+            background-color: #E9E6DC;
+            border: 1px solid #D8D2C3;
+            border-radius: 8px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .dream-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .dream-card h2 {
+            color: #556B4F;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .dream-card p {
+            color: #55594F;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        /* MY VISION */
+        .vision {
+            margin-top: 40px;
+            padding: 35px;
+            background-color: #556B4F;
+            color: #F5F3EB;
+            border-radius: 8px;
+        }
+
+        .vision h2 {
+            margin-bottom: 20px;
+            font-size: 25px;
+        }
+
+        .vision p {
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #D8D2C3;
+            color: #77796F;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 20px 5%;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .heading h1 {
+                font-size: 35px;
+            }
+
+            .dream-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dream-card {
+                padding: 25px;
+            }
+
+            .vision {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">MY PERSONAL SPACE</div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="dreams.html">Dreams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- DREAMS -->
+    <main class="container">
+
+        <section class="heading">
+            <p>MY FUTURE & ASPIRATIONS</p>
+            <h1>My Dreams</h1>
+        </section>
+
+        <p class="intro">
+            Everyone has dreams that inspire them to keep
+            moving forward. I also have goals that I hope
+            to achieve someday. These dreams motivate me
+            to continue learning, improving, and working
+            hard for the future I want to have.
+        </p>
+
+        <section class="dream-grid">
+
+            <!-- CAREER -->
+            <article class="dream-card">
+
+                <h2>Career & Financial Stability</h2>
+
+                <p>
+                    One of my biggest dreams is to have
+                    a stable and decent job with a good
+                    income. I want to become financially
+                    stable, support myself, and help
+                    the people who matter to me.
+                </p>
+
+            </article>
+
+            <!-- TRAVEL -->
+            <article class="dream-card">
+
+                <h2>Travel & Experiences</h2>
+
+                <p>
+                    I dream of visiting different
+                    countries and exploring famous
+                    tourist destinations. I hope to
+                    experience these adventures with
+                    my girlfriend, create memories,
+                    and discover different places
+                    together someday.
+                </p>
+
+            </article>
+
+            <!-- PROGRAMMING -->
+            <article class="dream-card">
+
+                <h2>Mastering Programming</h2>
+
+                <p>
+                    I want to master programming
+                    and continuously improve my
+                    technical skills. I hope to become
+                    a skilled developer who can create
+                    useful projects, solve problems,
+                    and build a successful career
+                    in the technology industry.
+                </p>
+
+            </article>
+
+            <!-- FUTURE -->
+            <article class="dream-card">
+
+                <h2>A Better Future</h2>
+
+                <p>
+                    I dream of living a life that
+                    I can be proud of. I want to
+                    achieve my goals, enjoy the
+                    results of my hard work, and
+                    become the person I have always
+                    hoped to be.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- PERSONAL VISION -->
+        <section class="vision">
+
+            <h2>My Vision for the Future</h2>
+
+            <p>
+                I hope that someday, all the dreams I
+                have today will become part of my reality.
+                I know that achieving them will take
+                time, patience, effort, and dedication.
+                I may still have a long way to go, but
+                I am willing to learn and work hard.
+                I want my future self to look back and
+                be proud that I never gave up on the
+                dreams I once had.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 My Personal Website | Designed by Jade</p>
+    </footer>
+
+</body>
+</html>
